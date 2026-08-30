@@ -1,4 +1,4 @@
-﻿asttokens==3.0.2
+asttokens==3.0.2
 blinker==1.9.0
 click==8.5.0
 colorama==0.4.6
