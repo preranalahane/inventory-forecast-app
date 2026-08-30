@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventory Demand Forecast</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Weekly Demand Forecast</h1>
+    <p class="subtitle"> Select a category and location to forecast next week's demand</p>
+
+    <div class="form-group">
+      <label for="category-select">Category</label>
+      <select id="category-select">
+        <option value="">Loading categories...</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="location-select">Location</label>
+      <select id="location-select">
+        <option value="">Loading locations...</option>
+      </select>
+    </div>
+
+    <button id="forecast-btn">Run Forecast</button>
+
+    <div id="ticket-area"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
